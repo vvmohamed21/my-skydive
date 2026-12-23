@@ -18,6 +18,16 @@
 
 ---
 
+## Live Demo
+
+<p align="center">
+  <img src="demo.gif" alt="My-Skydive Demo" width="90%" />
+</p>
+
+> If you find **My-Skydive** useful, consider giving it a ⭐ on GitHub!
+
+---
+
 ## Why My-Skydive?
 
 Most open-source Skydive clones are either **macOS-only**, **too heavy**, or suffer from **inaccurate clicking**, **false "done" claims**, and **ugly console windows**. **My-Skydive** combines the strongest ideas from the community into a lean, hackable Python agent built specifically for **Windows**:
