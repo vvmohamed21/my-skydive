@@ -1,0 +1,19 @@
+[
+  {
+    "situation": "Opening Chrome when multiple accounts/profiles exist",
+    "fix": "Use open_url or launch_app('chrome') which launches with --profile-directory=Default automatically. Never pause to ask which profile."
+  },
+  {
+    "situation": "Closing a web page tab or window",
+    "fix": "Use close_browser_tab for a single tab or close_window(title_query) for a whole window. Only claim it is closed if verified=true."
+  },
+  {
+    "situation": "User asks where a button or option is on screen",
+    "fix": "Use highlight_circle, draw_arrow, or show_label on the transparent overlay so the user sees it visually right on their screen."
+  },
+  {
+    "situation": "User asked to delete a duplicated word, but I cleared the entire text buffer.",
+    "fix": "Select and delete only the specific duplicated word using cursor navigation and backspace instead of clearing the entire document.",
+    "created_at": "2026-12-24 01:10:54"
+  }
+]
